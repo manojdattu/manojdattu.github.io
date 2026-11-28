@@ -254,6 +254,7 @@
                 <h1 class="header-name" itemprop="name">Manoj Meenakshi Dattatreya</h1>
                 
                 <div class="title-bar">
+                    <span class="header-title">Machine Learning Engineer · ML Infrastructure &amp; Validation</span>
                     <ul class="contact-links">
                         <li><a href="mailto:manojdattu@gmail.com" title="Email"><i class="fas fa-envelope"></i></a></li>
                         <li><a href="https://www.linkedin.com/in/manojdattu/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a></li>
@@ -266,8 +267,65 @@
 
         <div class="executive-summary" itemprop="description">
             <p>I build the things that make "it just works" actually work at <i class="fab fa-apple"></i>-scale, while obsessing over the details that define the future.</p>
+            <p>10 years across test engineering, distributed systems and ML infrastructure, with deep expertise in large-scale model inference, data pipelines and end-to-end validation.</p>
         </div>
     </header>
+
+    <!-- Experience Section -->
+    <section class="content-section">
+        <header class="section-header">
+            <h2><i class="fas fa-briefcase"></i> Experience</h2>
+        </header>
+
+        <div class="resume-item" itemprop="worksFor" itemscope itemtype="http://schema.org/Organization">
+            <div class="resume-item-header">
+                <span class="resume-item-title">Machine Learning Engineer</span>
+                <span class="resume-item-details">April 2024 — Present</span>
+            </div>
+            <div class="resume-item-company">
+                <i class="fab fa-apple"></i> <span itemprop="name">Apple Inc. - Apple Ads</span>
+            </div>
+            <ul class="resume-item-copy">
+                <li>Built and own an offline batch inference platform on Apache Ray that scores up to 1.5B ad candidates per job for ranking and LLM models on CPU and GPU; onboarding a new model takes one config file, not new code.</li>
+                <li>Proved offline scores match live production serving to within floating-point precision, so teams can measure a model's impact on past traffic before deploying it.</li>
+                <li>Ran counterfactual evaluation of a new ranking model on a full day of production traffic (9B+ candidates), matching live serving on 100% of spot-checked results.</li>
+                <li>Migrated the LLM judge that measures ad quality in experiments onto TensorRT-LLM: traced score drift to 4 configuration mismatches, made results deterministic run-to-run, and cut validation turnaround from days to minutes.</li>
+                <li>Added validation checks that caught silent data bugs before launch, including one that would have skewed 46% of model scores.</li>
+                <li>Shipped a daily Airflow pipeline that sets budget pacing for ~600–800 ad campaigns.</li>
+                <li>Built an online gRPC scoring service (200 candidates per request) and the Spark pipeline that turns its logs into training data.</li>
+            </ul>
+        </div>
+
+        <div class="resume-item">
+            <div class="resume-item-header">
+                <span class="resume-item-title">Senior Software Engineer</span>
+                <span class="resume-item-details">May 2018 — March 2024</span>
+            </div>
+            <div class="resume-item-company">
+                <i class="fas fa-chart-line"></i> AppDynamics (Cisco Systems)
+            </div>
+            <ul class="resume-item-copy">
+                <li>Founding member of Agent Installer, simplifying customer experience for APM agent fleet management.</li>
+                <li>Designed public-facing REST APIs for install, upgrade, and rollback of monitoring agents.</li>
+                <li>Utilized Terraform to establish infrastructure on AWS/Azure, reducing long-running costs by 40%.</li>
+                <li>Built robust CI/CD pipelines for Kubernetes service deployment across multiple regions.</li>
+            </ul>
+        </div>
+
+        <div class="resume-item">
+            <div class="resume-item-header">
+                <span class="resume-item-title">Software Engineer in Test</span>
+                <span class="resume-item-details">Feb 2016 — May 2018</span>
+            </div>
+            <div class="resume-item-company">
+                <i class="fas fa-folder-tree"></i> iManage LLC
+            </div>
+            <ul class="resume-item-copy">
+                <li>Automated test scenarios for Mobile, Desktop, and Web clients using Python and Selenium, reducing manual effort by 60%.</li>
+                <li>Supported 3 major GA releases by managing bug evaluation and regression for 300+ customers.</li>
+            </ul>
+        </div>
+    </section>
 
     <!-- Skills Section -->
     <section class="content-section">
@@ -312,59 +370,20 @@
                     <span class="skill-tag">Terraform</span>
                     <span class="skill-tag">CI/CD</span>
                     <span class="skill-tag">Linux</span>
-                    <span class="skill-tag">BATS</span>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section class="content-section">
-        <header class="section-header">
-            <h2><i class="fas fa-briefcase"></i> Experience</h2>
-        </header>
-
-        <div class="resume-item" itemprop="worksFor" itemscope itemtype="http://schema.org/Organization">
-            <div class="resume-item-header">
-                <span class="resume-item-title">Machine Learning Engineer</span>
-                <span class="resume-item-details">May 2018 — Present</span>
+            <div class="skill-category">
+                <h3>ML Systems</h3>
+                <div class="skill-list">
+                    <span class="skill-tag">Apache Ray</span>
+                    <span class="skill-tag">NVIDIA Triton</span>
+                    <span class="skill-tag">TensorRT-LLM</span>
+                    <span class="skill-tag">TensorFlow</span>
+                    <span class="skill-tag">XGBoost</span>
+                    <span class="skill-tag">ONNX</span>
+                    <span class="skill-tag">LLM Inference</span>
+                </div>
             </div>
-            <div class="resume-item-company">
-                <i class="fab fa-apple"></i> <span itemprop="name">Apple Inc. - Apple Ads</span>
-            </div>
-            <ul class="resume-item-copy">
-                <li>Machine Learning Engineer at Apple Ads, specializing in model inferencing, feature store & engineering, and high-scale model deployments.</li>
-            </ul>
-        </div>
-
-        <div class="resume-item">
-            <div class="resume-item-header">
-                <span class="resume-item-title">Senior Software Engineer</span>
-                <span class="resume-item-details">May 2018 — March 2024</span>
-            </div>
-            <div class="resume-item-company">
-                <i class="fas fa-chart-line"></i> AppDynamics (Cisco Systems)
-            </div>
-            <ul class="resume-item-copy">
-                <li>Founding member of Agent Installer, simplifying customer experience for APM agent fleet management.</li>
-                <li>Designed public-facing REST APIs for install, upgrade, and rollback of monitoring agents.</li>
-                <li>Utilized Terraform to establish infrastructure on AWS/Azure, reducing long-running costs by 70%.</li>
-                <li>Built robust CI/CD pipelines for Kubernetes service deployment across multiple regions.</li>
-            </ul>
-        </div>
-
-        <div class="resume-item">
-            <div class="resume-item-header">
-                <span class="resume-item-title">Software Engineer in Test</span>
-                <span class="resume-item-details">Feb 2016 — May 2018</span>
-            </div>
-            <div class="resume-item-company">
-                <i class="fas fa-folder-tree"></i> iManage LLC
-            </div>
-            <ul class="resume-item-copy">
-                <li>Automated test scenarios for Mobile, Desktop, and Web clients using Python and Selenium, reducing manual effort by 60%.</li>
-                <li>Supported 3 major GA releases by managing bug evaluation and regression for 300+ customers.</li>
-            </ul>
         </div>
     </section>
 
