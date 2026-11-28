@@ -293,10 +293,7 @@
                 <li>Built and own an offline batch inference platform on Apache Ray that scores up to 1.5B ad candidates per job for ranking and LLM models on CPU and GPU; onboarding a new model takes one config file, not new code.</li>
                 <li>Proved offline scores match live production serving to within floating-point precision, so teams can measure a model's impact on past traffic before deploying it.</li>
                 <li>Ran counterfactual evaluation of a new ranking model on a full day of production traffic (9B+ candidates), matching live serving on 100% of spot-checked results.</li>
-                <li>Migrated the LLM judge that measures ad quality in experiments onto TensorRT-LLM: traced score drift to 4 configuration mismatches, made results deterministic run-to-run, and cut validation turnaround from days to minutes.</li>
                 <li>Added validation checks that caught silent data bugs before launch, including one that would have skewed 46% of model scores.</li>
-                <li>Shipped a daily Airflow pipeline that sets budget pacing for ~600–800 ad campaigns.</li>
-                <li>Built an online gRPC scoring service (200 candidates per request) and the Spark pipeline that turns its logs into training data.</li>
             </ul>
         </div>
 
